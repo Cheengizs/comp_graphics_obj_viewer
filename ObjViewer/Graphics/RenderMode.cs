@@ -1,7 +1,9 @@
-﻿namespace ObjViewer.Graphics;
-
-public enum RenderMode
+﻿namespace ObjViewer.Graphics
 {
-    Wireframe,
-    FlatShaded
+    public enum RenderMode
+    {
+        Wireframe,
+        FlatShaded,
+        PhongShaded
+    }
 }

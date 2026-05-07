@@ -118,6 +118,7 @@ namespace ObjViewer
 
             if (e.Key == Key.D1) _renderer.CurrentRenderMode = RenderMode.Wireframe;
             if (e.Key == Key.D2) _renderer.CurrentRenderMode = RenderMode.FlatShaded;
+            if (e.Key == Key.D3) _renderer.CurrentRenderMode = RenderMode.PhongShaded;
 
             Render();
         }
